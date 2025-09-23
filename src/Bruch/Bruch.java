@@ -30,4 +30,13 @@ public class Bruch {
         int z = this.zaehler;
         return(z);
     }
+    public void setzen(int z,int n){
+        this.zaehler=z;
+        this.nenner=n;
+    }
+
+    public void setzten(int wert){
+        this.zaehler=wert;
+        this.nenner=wert;
+    }
 }

@@ -12,10 +12,14 @@ public class Bruchtest {
 
 
 
-        bruch1.erweitern(2);
-        bruch1.ausgeben();
+       // bruch1.erweitern(2);
+       // bruch1.ausgeben();
 
-        bruch1.multiplizieren(bruch2);
-        bruch1.ausgeben();
+       // bruch1.multiplizieren(bruch2);
+       // bruch1.ausgeben();
+
+        int z = bruch1.getZaehler();
+        System.out.println(z);
+    ;
     }
 }
